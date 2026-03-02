@@ -1,0 +1,10 @@
+
+.link {
+  color: lightblue;
+}
+
+.navbar{
+  background-color: #000;
+  display: flex;
+  gap: 24px;
+}

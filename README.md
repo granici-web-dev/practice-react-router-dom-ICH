@@ -1,16 +1,52 @@
-# React + Vite
+Задание
+    1. Создание нового React-приложения:
+Откройте терминал и создайте новое React-приложение с помощью Vite
+    2. Установка React Router Dom:
+Установите последнюю версию React Router Dom, введя команду в терминале:
+npm install react-router-dom
+    3. Создание страниц приложения:
+В папке `src` создайте папку `pages` для хранения страниц вашего приложения.
+Внутри папки `pages` создайте следующие файлы:
+`Home.js` для главной страницы.
+`Users.js` для страницы списка пользователей.
+`UserProfile.js` для страницы профиля пользователя.
+Создайте базовые компоненты для этих страниц:
+`Home.js`: создайте простой функциональный компонент, который будет отображать приветственное сообщение.
+`Users.js`: создайте функциональный компонент, который будет отображать список пользователей. Используйте массив объектов для хранения данных о пользователях.
+`UserProfile.js`: создайте функциональный компонент, который будет отображать информацию о конкретном пользователе. Используйте параметры маршрута для получения идентификатора пользователя из URL.
+    4. Настройка маршрутизации:
+В папке `src` создайте папку `components` для хранения дополнительных компонентов приложения.
+Внутри папки `components` создайте файл `Navbar.js` для компонента навигационной панели.
+В файле `Navbar.js`:
+Импортируйте `Link` из `react-router-dom`.
+Создайте функциональный компонент, который будет отображать ссылки для навигации между страницами (например, "Home" и "Users").
+В файле `App.js`:
+Импортируйте `BrowserRouter`, `Routes` и `Route` из `react-router-dom`.
+Импортируйте компоненты страниц (`Home`, `Users` и `UserProfile`) и компонент `Navbar`.
+Оберните содержимое вашего приложения в `BrowserRouter`.
+Создайте маршруты для каждой страницы, используя `Routes` и `Route`.
+    5. Добавление фиктивных данных и маршрутизации:
+В файле `Users.js`:
+Создайте массив объектов, представляющих пользователей. Каждый объект должен содержать `id` и `name`.
+Переберите массив пользователей и создайте список элементов с именами пользователей.
+Для каждого элемента списка используйте компонент `Link` из `react-router-dom`, чтобы создать ссылку на страницу профиля пользователя с использованием идентификатора пользователя.
+В файле `UserProfile.js`:
+Импортируйте `useParams` из `react-router-dom`.
+Используйте `useParams` для получения параметра `userId` из URL.
+Найдите пользователя в массиве данных, соответствующего идентификатору, полученному из URL.
+Отобразите информацию о пользователе (например, имя, возраст, биография).
+Collapse
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## React Compiler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+
+
+
+
+
+
